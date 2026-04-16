@@ -1,8 +1,8 @@
 # OrbitalCommons
 
-High-quality, open-source **Rust** libraries for satellite imaging, satellite navigation, and space exploration — free for astronomers and commercial enterprise alike.
+High-quality, open-source libraries and tools for satellite imaging, satellite navigation, and space exploration — free for astronomers and commercial enterprise alike.
 
-We believe the foundational tools for working with space data should be fast, reliable, and accessible to everyone. Our libraries are built in Rust for performance and safety, with Python bindings where it makes sense.
+We believe the foundational tools for working with space data should be fast, reliable, and accessible to everyone. We use the right language for each job — Rust where performance and safety matter most, Python where the ecosystem and ergonomics win, and whatever else best serves the problem.
 
 ## Repositories
 
